@@ -1071,14 +1071,14 @@
   .ticket-card:active{transform:scale(0.985);}
   .ticket-card .ticket-info{border-left:2px dashed var(--line);}
   .ticket-card .ti-image{
-    /* 海報固定 2:3 標準海報比例，不再被卡片高度拉長裁切 */
-    width:112px;aspect-ratio:2/3;flex-shrink:0;align-self:flex-start;
+    /* 海報依原圖比例完整顯示，不裁切、不拉伸 */
+    width:112px;flex-shrink:0;align-self:flex-start;
     margin:10px 0 10px 10px;border-radius:10px;overflow:hidden;
     background:var(--input-bg);position:relative;
   }
-  .ticket-card .ti-image img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;}
+  .ticket-card .ti-image img{width:100%;height:auto;display:block;}
   .ticket-card .ti-placeholder{
-    width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:26px;
+    width:100%;aspect-ratio:2/3;display:flex;align-items:center;justify-content:center;font-size:26px;
   }
   .ticket-card .ticket-info{flex:1;min-width:0;display:flex;flex-direction:column;}
   .ticket-card .ticket-title-bar{
@@ -3489,7 +3489,7 @@ const CONFIG = {
   GOOGLE_CLIENT_ID: '452560318422-04mc4mnpn78924sll2eimm8cqo55k8kr.apps.googleusercontent.com'
 };
 
-const APP_VERSION = '2026-12-12.8.3';
+const APP_VERSION = '2026-12-12.8.4';
 const MIN_BACKEND_VERSION_ = '2026-12-12.5.3'; // 前端最低需求後端版（.6/.7/.8 為純前端介面優化，後端維持 .5.3 即可）
 let BACKEND_VERSION_ = '';
 /* ===== 介面優化第二批（.7）：統一線條圖示系統 =====
