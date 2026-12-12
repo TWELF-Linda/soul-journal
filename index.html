@@ -2474,9 +2474,9 @@
       <div class="field-label" style="margin-top:0;">📜 收藏一句名言佳句</div>
       <textarea id="quoteTextInput" placeholder="寫下打動你的一句話……" oninput="onQuoteTextInput_()"></textarea>
       <div id="quoteTextCount" style="text-align:right;font-size:12px;color:var(--ink-soft);margin-top:2px;">0 / 300</div>
-      <input type="text" id="quoteAuthorInput" maxlength="160" placeholder="作者或出處（選填；可寫成「作者<<書名>>」）" style="width:100%;box-sizing:border-box;background:var(--input-bg);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;color:var(--ink);font-family:inherit;margin-top:8px;">
+      <input type="text" id="quoteAuthorInput" maxlength="160" placeholder="作者或出處（選填；可寫成「作者《書名》」）" style="width:100%;box-sizing:border-box;background:var(--input-bg);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;color:var(--ink);font-family:inherit;margin-top:8px;">
       <button class="submit-btn" id="quoteSubmitBtn" style="width:100%;margin-top:10px;" onclick="submitQuote()">收藏這一句</button>
-      <div class="tool-desc" style="margin-top:8px;">首頁的句子會自然輪替：雙數日顯示你收藏的名言（每一輪都會隨機排序、一輪內不重複，也可以在首頁按「換一句」），單數日顯示每日鼓勵語。出處可寫成「作者<<書名>>」，會自動拆成作者與書名。</div>
+      <div class="tool-desc" style="margin-top:8px;">首頁的句子會自然輪替：雙數日顯示你收藏的名言（每一輪都會隨機排序、一輪內不重複，也可以在首頁按「換一句」），單數日顯示每日鼓勵語。出處可寫成「作者《書名》」，會自動拆成作者與書名。</div>
     </div>
     <div class="card">
       <div class="field-label" style="margin-top:0;cursor:pointer;" onclick="toggleQuoteBatch()">📥 批次匯入名言 <span id="quoteBatchArrow" style="font-size:12px;color:var(--ink-soft);">▼ 展開</span></div>
@@ -3489,7 +3489,7 @@ const CONFIG = {
   GOOGLE_CLIENT_ID: '452560318422-04mc4mnpn78924sll2eimm8cqo55k8kr.apps.googleusercontent.com'
 };
 
-const APP_VERSION = '2026-12-12.8.4';
+const APP_VERSION = '2026-12-13.8.5';
 const MIN_BACKEND_VERSION_ = '2026-12-12.5.3'; // 前端最低需求後端版（.6/.7/.8 為純前端介面優化，後端維持 .5.3 即可）
 let BACKEND_VERSION_ = '';
 /* ===== 介面優化第二批（.7）：統一線條圖示系統 =====
